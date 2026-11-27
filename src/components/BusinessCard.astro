@@ -256,6 +256,44 @@ const qrPath = qr.data
       card.classList.remove("active");
     }
 
+    // Absicherung für Browser, deren Treffertest in der 3D-gedrehten Karte
+    // danebenliegt (manche Android-Browser): Landet ein Tipp nicht auf einem
+    // Knopf oder Link, sondern auf der Karte, wird der Knopf oder Link der
+    // sichtbaren Seite ausgelöst, in dessen Fläche (plus etwas Rand) der Tipp
+    // liegt. getBoundingClientRect berücksichtigt die Transformationen.
+    function visibleFace() {
+      if (!card.classList.contains("flipped")) return card.querySelector(".face.front");
+      var modes = ["contact", "qr", "dev"];
+      for (var j = 0; j < modes.length; j++) {
+        if (card.classList.contains("mode-" + modes[j])) {
+          return card.querySelector(".face.back-" + modes[j]);
+        }
+      }
+      return null;
+    }
+    scene.addEventListener("click", function (e) {
+      var t = e.target;
+      if (t && t.closest && t.closest("button, a")) return;
+      var face = visibleFace();
+      if (!face) return;
+      var targets = face.querySelectorAll("button, a");
+      var pad = 10;
+      for (var k = 0; k < targets.length; k++) {
+        var r = targets[k].getBoundingClientRect();
+        if (
+          r.width > 0 &&
+          e.clientX >= r.left - pad &&
+          e.clientX <= r.right + pad &&
+          e.clientY >= r.top - pad &&
+          e.clientY <= r.bottom + pad
+        ) {
+          e.preventDefault();
+          targets[k].click();
+          return;
+        }
+      }
+    });
+
     scene.addEventListener("pointermove", onMove);
     scene.addEventListener("pointerenter", function () {
       card.classList.add("active");
