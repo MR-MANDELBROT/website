@@ -34,7 +34,6 @@
   <main id="inhalt" class="wrap narrow doc">
     <div class="page-head">
       <h1>Datenschutzerklärung</h1>
-      <p class="draft" role="note">Entwurf. Vor der Veröffentlichung rechtlich prüfen lassen.</p>
       <p class="lead">Kurz gesagt: Tabby Focus hat kein Konto und kein Tracking. Was deine Geräte abgleichen, liegt in deiner privaten iCloud. Wir als Anbieter bekommen deine Daten aus der App nicht zu sehen. Einzige Ausnahme vom Grundsatz ohne eigenen Server ist ein kleiner Vermittler für Fokus-Freunde auf Android (Abschnitt 11), der nichts speichert.</p>
     </div>
 
@@ -46,11 +45,13 @@
       <li>Tabby Focus betreibt keinen eigenen Server für deine Daten. Die App spricht mit iCloud von Apple, auf Android für Fokus-Freunde ohne Apple-ID mit einem Vermittler bei Cloudflare (Abschnitt 11), und, nur wenn du es einrichtest, mit Diensten, die du selbst auswählst.</li>
       <li>Du legst bei Tabby Focus kein Konto an. Für den Abgleich nutzt die App deine Apple-ID.</li>
       <li>Die App enthält keine Analyse-Dienste, keine Werbung und keine Werbe-Kennungen. Sie erstellt kein Profil über dich.</li>
-      <li>Wir verkaufen keine Daten und geben keine weiter.</li>
+      <li>Wir verkaufen keine Daten und geben keine an Dritte für deren eigene Zwecke weiter.</li>
+      <li>Es gibt keine automatisierte Entscheidung über dich im Sinne von Art. 22 DSGVO.</li>
     </ul>
 
     <h2 id="geraet">3. Daten auf deinem Gerät</h2>
     <p>Die App speichert ihre Daten auf deinem Gerät: Einstellungen, Regeln, Orte, Habits, Aufgaben, Fokus-Sessions, das Guthaben als Liste von Buchungen und den Fortschritt der Katze. Dazu kommen Daten, die nur das Gerät selbst braucht, etwa laufende Freigaben und der Zustand an deinen Orten. Löschst du die App, sind diese Daten vom Gerät entfernt.</p>
+    <p>Was nur auf deinem Gerät verarbeitet wird, erhalten wir nicht. Den Zugriff auf Standort, Kalender, Erinnerungen, Health bzw. Health Connect, Bildschirmzeit, Bedienungshilfe, Nutzungszugriff und Kamera erteilst du einzeln in den Systemeinstellungen und kannst ihn dort jederzeit zurücknehmen; die Abschnitte 5 bis 9 sagen, wofür die App ihn nutzt.</p>
 
     <h2 id="icloud">4. Abgleich über deine private iCloud</h2>
     <p>Damit iPhone, Mac und weitere Geräte denselben Stand haben, legt die App ihre Daten in der privaten iCloud-Datenbank deiner Apple-ID ab (Apple CloudKit). Abgeglichen werden Einstellungen, Regeln, Orte (Name, Koordinate, Radius), Habits und Aufgaben, Fokus-Sessions, die Buchungen des Guthabens, der Fortschritt der Katze und je Gerät Name, Plattform und an welchem deiner gespeicherten Orte es sich gerade befindet.</p>
@@ -58,13 +59,13 @@
     <p>Rechtsgrundlage ist die Erfüllung des Nutzungsvertrags (Art. 6 Abs. 1 lit. b DSGVO). Ohne iCloud läuft die App nur auf dem einen Gerät.</p>
 
     <h3>Android</h3>
-    <p>Auf Android erreicht die App iCloud über die Web-Schnittstelle von Apple. Dafür meldest du dich einmal in einer Anmeldeseite von Apple mit deiner Apple-ID an. Damit Android die Daten lesen kann, koppelst du das Gerät mit iPhone oder Mac: Diese zeigen einen Schlüssel als QR-Code, mit dem deine Geräte die Daten so ablegen, dass nur gekoppelte Geräte sie öffnen können. Ohne Anmeldung läuft die App auf Android für sich allein.</p>
+    <p>Auf Android erreicht die App iCloud über die Web-Schnittstelle von Apple. Dafür meldest du dich einmal in einer Anmeldeseite von Apple mit deiner Apple-ID an. Damit Android die Daten lesen kann, koppelst du das Gerät mit iPhone oder Mac: Diese zeigen einen Schlüssel als QR-Code, mit dem deine Geräte die Daten so ablegen, dass nur gekoppelte Geräte sie öffnen können. Den Code liest die App mit der Kamera; das Kamerabild bleibt auf dem Gerät und wird nicht gespeichert. Ohne Anmeldung läuft die App auf Android für sich allein.</p>
 
     <h2 id="sperren">5. Bildschirmzeit und Sperren</h2>
     <ul>
       <li><strong>iPhone:</strong> Die App nutzt die Bildschirmzeit-Schnittstelle von iOS. Welche Apps du sperrst, wählst du in einer Auswahl von Apple; die App erhält dafür nur undurchsichtige Kennungen, keine App-Namen. Die Bildschirmzeit gesperrter Apps zeigt die App nur an, sie verlässt das Gerät nicht.</li>
       <li><strong>Mac:</strong> Die App prüft, welche App vorn ist und, in unterstützten Browsern, welche Adresse der aktive Tab hat. Dafür fragt macOS je Browser um Erlaubnis (Automation). Die Adressen werden nur auf dem Mac mit deinen Regeln verglichen und nicht übertragen.</li>
-      <li><strong>Android:</strong> Eine Bedienungshilfe erkennt, welche App vorn ist, und liest in bekannten Browsern die Adressleiste. Der Nutzungszugriff liefert die Zeit in Apps für produktive Zeit und Habits. Beides wird nur auf dem Gerät ausgewertet.</li>
+      <li><strong>Android:</strong> Eine Bedienungshilfe erkennt, welche App vorn ist, und liest in bekannten Browsern die Adressleiste. Der Nutzungszugriff liefert die Zeit in Apps für produktive Zeit und Habits. Damit du Apps für Regeln auswählen kannst, liest die App die Liste der installierten Apps. All das wird nur auf dem Gerät ausgewertet.</li>
     </ul>
     <p>Abgeglichen werden nur deine Regeln und die daraus verdienten oder eingelösten Minuten, nicht, welche Apps du wie lange genutzt hast.</p>
 
@@ -75,17 +76,17 @@
     <p>Eine Regel kann gelten, solange ein Termin aus von dir gewählten Kalendern läuft. Dafür liest die App die Termine dieser Kalender, nur lesend. Die Termine bleiben auf dem Gerät. Mit der Regel abgeglichen wird nur, welche Kalender sie verwendet.</p>
 
     <h2 id="health">8. Apple Health und Health Connect</h2>
-    <p>Wenn du es erlaubst, liest die App Trainings, Bewegungsminuten, Schritte und Achtsamkeitsminuten, um dir dafür Guthaben gutzuschreiben oder Habits abzuhaken. Auf dem iPhone kann sie auf Wunsch deine Fokuszeit als Achtsamkeitsminuten in Health sichern. Abgeglichen werden nur die daraus entstandenen Buchungen, keine Gesundheitsdaten im Einzelnen. Daten aus Health werden nie für Werbung genutzt oder weitergegeben.</p>
+    <p>Wenn du es erlaubst, liest die App Trainings, Bewegungsminuten, Schritte und Achtsamkeitsminuten, um dir dafür Guthaben gutzuschreiben oder Habits abzuhaken. Auf dem iPhone kann sie auf Wunsch deine Fokuszeit als Achtsamkeitsminuten in Health sichern. Abgeglichen werden nur die daraus entstandenen Buchungen, keine Gesundheitsdaten im Einzelnen. Daten aus Health werden nie für Werbung genutzt oder weitergegeben. Rechtsgrundlage ist deine ausdrückliche Einwilligung (Art. 6 Abs. 1 lit. a, Art. 9 Abs. 2 lit. a DSGVO), die du in Health bzw. Health Connect jederzeit widerrufen kannst.</p>
 
     <h2 id="erinnerungen">9. Erinnerungen und Aufgaben-Apps</h2>
     <p>Mit deiner Erlaubnis liest die App, welche Erinnerungen (Apple Erinnerungen) du erledigt hast, und schreibt dir dafür Guthaben gut.</p>
-    <p>Optional kannst du Aufgaben-Apps verbinden, zum Beispiel Todoist, Notion, Asana, ClickUp, Linear, Habitify, Habitica oder Beeminder. Dafür trägst du deinen persönlichen Schlüssel des jeweiligen Dienstes ein. Er liegt im Schlüsselbund deines Geräts. Die App fragt den Dienst dann direkt von deinem Gerät aus nach erledigten Aufgaben. Für diese Verbindung gelten die Datenschutzbestimmungen des jeweiligen Dienstes. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du durch Entfernen des Schlüssels jederzeit widerrufen kannst.</p>
+    <p>Optional kannst du Aufgaben-Apps verbinden, zum Beispiel Todoist, Notion, Asana, ClickUp, Linear, Habitify, Habitica oder Beeminder. Dafür trägst du deinen persönlichen Schlüssel des jeweiligen Dienstes ein. Er wird mit den Einstellungen über deine private iCloud abgeglichen (Abschnitt 4), damit der Dienst auf all deinen Geräten verbunden ist, und liegt dort verschlüsselt wie die übrigen Inhalte. Die App fragt den Dienst dann direkt von deinem Gerät aus nach erledigten Aufgaben. Für diese Verbindung gelten die Datenschutzbestimmungen des jeweiligen Dienstes. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du durch Entfernen des Schlüssels jederzeit widerrufen kannst.</p>
 
     <h2 id="mitteilungen">10. Mitteilungen</h2>
     <p>Erinnerungen und Hinweise der App plant das Gerät selbst. Mitteilungen von Fokus-Freunden stellt iCloud über den Mitteilungsdienst von Apple zu.</p>
 
     <h2 id="freunde">11. Fokus-Freunde (optional)</h2>
-    <p>Fokus-Freunde sind aus, bis du sie einschaltest. Dann legt die App in der öffentlichen iCloud-Datenbank der App eine Karte für dich an. Ihr Name ist dein Freundescode.</p>
+    <p>Fokus-Freunde sind aus, bis du sie einschaltest. Dann legt die App in der öffentlichen iCloud-Datenbank der App eine Karte für dich an. Ihr Name ist dein Freundescode. Diese Datenbank betreibt Apple (Apple CloudKit); Apple kann die Daten dabei auch in den USA verarbeiten. Grundlage dafür ist die Zertifizierung von Apple Inc. nach dem EU-US Data Privacy Framework.</p>
     <ul>
       <li><strong>Lesbar für alle, die deinen Code kennen:</strong> Name und Aussehen deiner Katze und auf Wunsch dein Name. Ohne den Code lässt sich die Karte nicht finden, auch nicht durch Auflisten der Datenbank.</li>
       <li><strong>Freundschaftsanfragen:</strong> Eine Anfrage liegt als eigener Eintrag in der öffentlichen Datenbank, verschlüsselt für die angefragte Person. Nur sie kann lesen, wer sie anfragt. Die Anfrage verschwindet, sobald die Freundschaft steht oder du sie zurücknimmst.</li>
@@ -103,13 +104,15 @@
 
     <h2 id="stores">13. App Store und Google Play</h2>
     <p>Die App bekommst du über den App Store von Apple oder Google Play, die Fassung für den Mac direkt auf dieser Website. Für Kauf, Download und Updates über die Stores gelten die Datenschutzbestimmungen dieser Anbieter. Von ihnen erhalten wir nur zusammengefasste Zahlen, etwa zu Downloads, und gegebenenfalls Absturzberichte, wenn du deren Weitergabe in den Einstellungen deines Geräts erlaubt hast.</p>
+    <h3>Tabby Focus Plus</h3>
+    <p>Tabby Focus Plus kaufst du in der App über den App Store oder Google Play. Zahlung, Rechnung, Kündigung und Erstattung laufen vollständig über Apple bzw. Google; wir erhalten keine Zahlungsdaten und erfahren nicht, wer du bist. Damit Plus auch auf deinen anderen Geräten gilt, legt die App den Kaufbeleg, den Apple bzw. Google signiert hat (Produkt, Kaufzeitpunkt, Laufzeit und eine Kennung des Kaufs), in der privaten iCloud-Datenbank deiner Apple-ID ab. Jedes deiner Geräte prüft diesen Beleg selbst. Wir haben darauf keinen Zugriff.</p>
 
     <h2 id="website">14. Diese Website</h2>
     <p>Diese Website setzt keine Cookies, nutzt keine Analyse und lädt keine Schriften, Skripte oder Bilder von fremden Servern. Beim Aufruf verarbeitet der Hoster technisch notwendige Daten (zum Beispiel IP-Adresse, Zeitpunkt, aufgerufene Seite) in Server-Protokollen.</p>
-    <p>Hoster: GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages). GitHub kann die Daten dabei auch in den USA verarbeiten. Nach eigenen Angaben speichert GitHub die IP-Adressen der Besucher aus Sicherheitsgründen; wie lange, legt GitHub in seiner <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung</a> fest. Wir als Betreiber erhalten diese Protokolle nicht. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO).</p>
+    <p>Hoster: GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages). GitHub kann die Daten dabei auch in den USA verarbeiten; Grundlage dafür ist die Zertifizierung von GitHub nach dem EU-US Data Privacy Framework. Nach eigenen Angaben speichert GitHub die IP-Adressen der Besucher aus Sicherheitsgründen; wie lange, legt GitHub in seiner <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung</a> fest. Wir als Betreiber erhalten diese Protokolle nicht. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
     <h2 id="kontakt">15. Kontakt per E-Mail</h2>
-    <p>Schreibst du uns an die Adresse aus dem <a href="https://marquart.dev/impressum/">Impressum</a>, verwenden wir deine Adresse und deine Nachricht nur, um zu antworten, und löschen sie, wenn die Anfrage erledigt ist und keine Pflicht zur Aufbewahrung besteht.</p>
+    <p>Schreibst du uns an die Adresse aus dem <a href="https://marquart.dev/impressum/">Impressum</a>, verwenden wir deine Adresse und deine Nachricht nur, um zu antworten, und löschen sie, wenn die Anfrage erledigt ist und keine Pflicht zur Aufbewahrung besteht. Rechtsgrundlage ist die Bearbeitung deines Anliegens zur App (Art. 6 Abs. 1 lit. b DSGVO), sonst unser berechtigtes Interesse, Anfragen zu beantworten (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
     <h2 id="loeschen">16. Speicherdauer und Löschen</h2>
     <ul>
@@ -120,13 +123,14 @@
     </ul>
 
     <h2 id="rechte">17. Deine Rechte</h2>
-    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung jederzeit zu widerrufen. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren. Da wir die Daten aus der App nicht erhalten, kannst du die meisten dieser Rechte direkt in der App und in deinen iCloud-Einstellungen ausüben. Bei Fragen schreib uns, die Kontaktdaten stehen im <a href="https://marquart.dev/impressum/">Impressum</a>.</p>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung jederzeit zu widerrufen. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, etwa bei der für uns zuständigen, dem Bayerischen Landesamt für Datenschutzaufsicht (BayLDA). Da wir die Daten aus der App nicht erhalten, kannst du die meisten dieser Rechte direkt in der App und in deinen iCloud-Einstellungen ausüben. Bei Fragen schreib uns, die Kontaktdaten stehen im <a href="https://marquart.dev/impressum/">Impressum</a>.</p>
+    <p><strong>Widerspruchsrecht:</strong> Soweit wir Daten auf Grundlage berechtigter Interessen verarbeiten (Art. 6 Abs. 1 lit. f DSGVO, Abschnitte 14 und 15), kannst du dem jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben (Art. 21 DSGVO).</p>
 
     <h2 id="kinder">18. Kinder</h2>
     <p>Tabby Focus enthält keine Werbung und erhebt bei uns keine Daten, die App eignet sich deshalb für alle Altersstufen. Fokus-Freunde (Abschnitt 11) beruhen auf deiner Einwilligung: Bist du jünger als 16 Jahre, schalte sie nur mit Zustimmung deiner Eltern ein.</p>
 
     <h2 id="stand">19. Stand</h2>
-    <p>Stand: 17. November 2026. Ändert sich die App, passen wir diese Erklärung an.</p>
+    <p>Stand: 29. November 2026. Ändert sich die App, passen wir diese Erklärung an.</p>
   </main>
 
   <footer class="site-footer">
@@ -139,7 +143,7 @@
           <li><a href="https://marquart.dev/impressum/">Impressum</a></li>
         </ul>
       </nav>
-      <p>Tabby Focus von <a href="https://marquart.dev">Maximilian Marquart</a>. Ohne eigenen Server, ohne Tracking. Diese Seite lädt nichts von fremden Diensten.</p>
+      <p>Tabby Focus von <a href="https://marquart.dev">Maximilian Marquart</a>. Ohne Konto, ohne Tracking. Diese Seite lädt nichts von fremden Diensten.</p>
     </div>
   </footer>
 </body>
