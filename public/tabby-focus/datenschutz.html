@@ -34,7 +34,7 @@
   <main id="inhalt" class="wrap narrow doc">
     <div class="page-head">
       <h1>Datenschutzerklärung</h1>
-      <p class="lead">Kurz gesagt: Tabby Focus hat kein Konto und kein Tracking. Was deine Geräte abgleichen, liegt in deiner privaten iCloud. Wir als Anbieter bekommen deine Daten aus der App nicht zu sehen. Einzige Ausnahme vom Grundsatz ohne eigenen Server ist ein kleiner Vermittler für Fokus-Freunde auf Android (Abschnitt 11), der nichts speichert.</p>
+      <p class="lead">Kurz gesagt: Tabby Focus hat kein Konto, keine Werbung und kein Tracking. Was deine Geräte abgleichen, liegt in deiner privaten iCloud. Wir als Anbieter bekommen deine Daten aus der App nicht zu sehen. Die App schickt uns nur eine anonyme Statistik ohne Kennung, die du ausschalten kannst (Abschnitt 13). Einzige Ausnahme vom Grundsatz ohne eigenen Server ist ein kleiner Vermittler bei Cloudflare: für Fokus-Freunde auf Android (Abschnitt 11) und für diese Statistik.</p>
     </div>
 
     <h2 id="verantwortlich">1. Verantwortlich</h2>
@@ -42,9 +42,9 @@
 
     <h2 id="grundsatz">2. Der Grundsatz</h2>
     <ul>
-      <li>Tabby Focus betreibt keinen eigenen Server für deine Daten. Die App spricht mit iCloud von Apple, auf Android für Fokus-Freunde ohne Apple-ID mit einem Vermittler bei Cloudflare (Abschnitt 11), und, nur wenn du es einrichtest, mit Diensten, die du selbst auswählst.</li>
+      <li>Tabby Focus betreibt keinen eigenen Server für deine Daten. Die App spricht mit iCloud von Apple, auf Android für Fokus-Freunde ohne Apple-ID mit einem Vermittler bei Cloudflare (Abschnitt 11), für die anonyme Statistik mit demselben Vermittler (Abschnitt 13), und, nur wenn du es einrichtest, mit Diensten, die du selbst auswählst.</li>
       <li>Du legst bei Tabby Focus kein Konto an. Für den Abgleich nutzt die App deine Apple-ID.</li>
-      <li>Die App enthält keine Analyse-Dienste, keine Werbung und keine Werbe-Kennungen. Sie erstellt kein Profil über dich.</li>
+      <li>Die App enthält keine Werbung, keine Werbe-Kennungen und keine Analyse-Dienste von Dritten. Sie zählt nur anonym, welche Funktionen genutzt werden (Abschnitt 13), und erstellt kein Profil über dich.</li>
       <li>Wir verkaufen keine Daten und geben keine an Dritte für deren eigene Zwecke weiter.</li>
       <li>Es gibt keine automatisierte Entscheidung über dich im Sinne von Art. 22 DSGVO.</li>
     </ul>
@@ -102,35 +102,41 @@
     <p>Trägst du unter Einstellungen, Automatisierung eine Adresse ein, schickt die App bei Ereignissen wie einer beendeten Fokus-Session eine Nachricht an diese Adresse: Ereignis, Zeit, Name des Geräts, Guthaben und Details zum Ereignis. Die Adresse wählst du selbst, für den Empfänger bist du verantwortlich. Ohne Adresse wird nichts gesendet.</p>
     <p>Aktionen für die App Kurzbefehle laufen auf deinem Gerät.</p>
 
-    <h2 id="stores">13. App Store und Google Play</h2>
+    <h2 id="statistik">13. Anonyme Nutzungsstatistik</h2>
+    <p>Damit wir sehen, welche Funktionen genutzt werden und wo die App hakt, zählt sie einige Vorgänge und schickt die Zähler ab und zu an unseren Vermittler bei Cloudflare (Abschnitt 11). Gezählt wird zum Beispiel: dass die App heute geöffnet wurde, mit der Zahl der Tage seit dem ersten Öffnen und grob, wie viele Regeln und Habits es gibt; welche Funktionen eingerichtet sind; aus welcher Vorlage eine neue Regel stammt; wie eine Sperre geöffnet wurde (mit Guthaben oder nach dem Wartebildschirm); ob eine Fokus-Session zu Ende lief; wann die Seite zu Tabby Focus Plus erschien und ob ein Kauf geklappt hat. Dazu kommen Plattform, Version der App und ob sie aus einem Store oder aus TestFlight stammt.</p>
+    <p>Nicht dabei sind eine Kennung deines Geräts oder deiner Person, Namen von Apps, Websites, Regeln, Habits, Aufgaben, Orten oder Kalendern, Uhrzeiten, dein Standort und Daten aus der Bildschirmzeit. Die Meldungen lassen sich deshalb weder dir noch einander zuordnen. Der Vermittler addiert die Zähler zu Summen je Tag und speichert nur diese, in einer Datenbank von Cloudflare in der EU; einzelne Meldungen und deine IP-Adresse speichert er nicht. Cloudflare verarbeitet beim Zustellen technisch deine IP-Adresse (zur Übermittlung in die USA siehe Abschnitt 11).</p>
+    <p>Rechtsgrundlage ist unser berechtigtes Interesse, die App zu verbessern und Fehler zu finden (Art. 6 Abs. 1 lit. f DSGVO). Du kannst die Statistik jederzeit unter Einstellungen, Anonyme Statistik ausschalten. Dann zählt die App nichts mehr und löscht, was noch nicht gesendet ist. Die Summen je Tag bewahren wir auf, solange wir die App anbieten; sie lassen keinen Rückschluss auf einzelne Personen zu.</p>
+
+    <h2 id="stores">14. App Store und Google Play</h2>
     <p>Die App bekommst du über den App Store von Apple oder Google Play, die Fassung für den Mac direkt auf dieser Website. Für Kauf, Download und Updates über die Stores gelten die Datenschutzbestimmungen dieser Anbieter. Von ihnen erhalten wir nur zusammengefasste Zahlen, etwa zu Downloads, und gegebenenfalls Absturzberichte, wenn du deren Weitergabe in den Einstellungen deines Geräts erlaubt hast.</p>
     <h3>Tabby Focus Plus</h3>
     <p>Tabby Focus Plus kaufst du in der App über den App Store oder Google Play. Zahlung, Rechnung, Kündigung und Erstattung laufen vollständig über Apple bzw. Google; wir erhalten keine Zahlungsdaten und erfahren nicht, wer du bist. Damit Plus auch auf deinen anderen Geräten gilt, legt die App den Kaufbeleg, den Apple bzw. Google signiert hat (Produkt, Kaufzeitpunkt, Laufzeit und eine Kennung des Kaufs), in der privaten iCloud-Datenbank deiner Apple-ID ab. Jedes deiner Geräte prüft diesen Beleg selbst. Wir haben darauf keinen Zugriff.</p>
 
-    <h2 id="website">14. Diese Website</h2>
+    <h2 id="website">15. Diese Website</h2>
     <p>Diese Website setzt keine Cookies, nutzt keine Analyse und lädt keine Schriften, Skripte oder Bilder von fremden Servern. Beim Aufruf verarbeitet der Hoster technisch notwendige Daten (zum Beispiel IP-Adresse, Zeitpunkt, aufgerufene Seite) in Server-Protokollen.</p>
     <p>Hoster: GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages). GitHub kann die Daten dabei auch in den USA verarbeiten; Grundlage dafür ist die Zertifizierung von GitHub nach dem EU-US Data Privacy Framework. Nach eigenen Angaben speichert GitHub die IP-Adressen der Besucher aus Sicherheitsgründen; wie lange, legt GitHub in seiner <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung</a> fest. Wir als Betreiber erhalten diese Protokolle nicht. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
-    <h2 id="kontakt">15. Kontakt per E-Mail</h2>
+    <h2 id="kontakt">16. Kontakt per E-Mail</h2>
     <p>Schreibst du uns an die Adresse aus dem <a href="https://marquart.dev/impressum/">Impressum</a>, verwenden wir deine Adresse und deine Nachricht nur, um zu antworten, und löschen sie, wenn die Anfrage erledigt ist und keine Pflicht zur Aufbewahrung besteht. Rechtsgrundlage ist die Bearbeitung deines Anliegens zur App (Art. 6 Abs. 1 lit. b DSGVO), sonst unser berechtigtes Interesse, Anfragen zu beantworten (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
-    <h2 id="loeschen">16. Speicherdauer und Löschen</h2>
+    <h2 id="loeschen">17. Speicherdauer und Löschen</h2>
     <ul>
       <li>In der App: Einstellungen, Zurücksetzen setzt Guthaben und Statistik, die Katze oder die Einstellungen zurück.</li>
       <li>Daten in iCloud löschst du in den iCloud-Einstellungen deines Geräts unter Speicher verwalten.</li>
       <li>Dein Profil für Fokus-Freunde wird gelöscht, wenn du Fokus-Freunde ausschaltest.</li>
+      <li>Die anonyme Statistik schaltest du unter Einstellungen, Anonyme Statistik aus; noch nicht gesendete Zähler löscht die App dann.</li>
       <li>Daten auf dem Gerät werden mit der App gelöscht.</li>
     </ul>
 
-    <h2 id="rechte">17. Deine Rechte</h2>
+    <h2 id="rechte">18. Deine Rechte</h2>
     <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, eine Einwilligung jederzeit zu widerrufen. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, etwa bei der für uns zuständigen, dem Bayerischen Landesamt für Datenschutzaufsicht (BayLDA). Da wir die Daten aus der App nicht erhalten, kannst du die meisten dieser Rechte direkt in der App und in deinen iCloud-Einstellungen ausüben. Bei Fragen schreib uns, die Kontaktdaten stehen im <a href="https://marquart.dev/impressum/">Impressum</a>.</p>
-    <p><strong>Widerspruchsrecht:</strong> Soweit wir Daten auf Grundlage berechtigter Interessen verarbeiten (Art. 6 Abs. 1 lit. f DSGVO, Abschnitte 14 und 15), kannst du dem jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben (Art. 21 DSGVO).</p>
+    <p><strong>Widerspruchsrecht:</strong> Soweit wir Daten auf Grundlage berechtigter Interessen verarbeiten (Art. 6 Abs. 1 lit. f DSGVO, Abschnitte 13, 15 und 16), kannst du dem jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben (Art. 21 DSGVO).</p>
 
-    <h2 id="kinder">18. Kinder</h2>
-    <p>Tabby Focus enthält keine Werbung und erhebt bei uns keine Daten, die App eignet sich deshalb für alle Altersstufen. Fokus-Freunde (Abschnitt 11) beruhen auf deiner Einwilligung: Bist du jünger als 16 Jahre, schalte sie nur mit Zustimmung deiner Eltern ein.</p>
+    <h2 id="kinder">19. Kinder</h2>
+    <p>Tabby Focus enthält keine Werbung und schickt uns nur anonyme Zähler ohne Kennung (Abschnitt 13), die App eignet sich deshalb für alle Altersstufen. Fokus-Freunde (Abschnitt 11) beruhen auf deiner Einwilligung: Bist du jünger als 16 Jahre, schalte sie nur mit Zustimmung deiner Eltern ein.</p>
 
-    <h2 id="stand">19. Stand</h2>
-    <p>Stand: 29. November 2026. Ändert sich die App, passen wir diese Erklärung an.</p>
+    <h2 id="stand">20. Stand</h2>
+    <p>Stand: 30. November 2026. Ändert sich die App, passen wir diese Erklärung an.</p>
   </main>
 
   <footer class="site-footer">
@@ -144,6 +150,7 @@
         </ul>
       </nav>
       <p>Tabby Focus von <a href="https://marquart.dev">Maximilian Marquart</a>. Ohne Konto, ohne Tracking. Diese Seite lädt nichts von fremden Diensten.</p>
+      <p class="credit">Apple, iPhone, iPad, Mac, Safari, iCloud und App Store sind Marken der Apple Inc., eingetragen in den USA und anderen Ländern. Android, Google Play und Chrome sind Marken der Google LLC.</p>
     </div>
   </footer>
 </body>
