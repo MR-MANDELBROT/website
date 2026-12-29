@@ -107,6 +107,7 @@ td:last-child { font-weight: 700; }
 .zahlen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 14px; }
 .zahl-karte { background: var(--holz); color: #e6dccd; border-radius: 16px; padding: 22px; font-size: 15px; }
 .zahl-karte .zahl { font-family: var(--serif); font-size: 44px; font-weight: 700; color: var(--bernstein); line-height: 1; margin: 0 0 10px; }
+.zahl-karte .zahl small { font-size: 22px; }
 .zahl-karte h4 { font-family: var(--serif); font-size: 19px; color: var(--creme); margin: 0 0 6px; }
 .zahl-karte p { margin: 0; }
 .zahl-karte b { color: var(--creme); }

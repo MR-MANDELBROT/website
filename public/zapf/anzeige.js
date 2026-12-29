@@ -56,15 +56,15 @@
   }
 
   var ruhig = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (ruhig) { zeige('SAUF'); schritt(0, 'Fertig gezapft: 0,5 Liter, genau bemessen.'); return; }
+  if (ruhig) { zeige('SAUF'); schritt(0, 'Fertig gezapft: 0,5 Liter.'); return; }
 
   var ZIEL = 500;
   var ablauf = [
     function (w) { zeige('PUSH'); schritt(1, 'Bereit: Der Gast drückt die Taste für 0,5 Liter.'); w(2400); },
-    function (w) { zeige('PAY '); schritt(2, 'PAY: bezahlen mit Karte oder Handy.'); w(2200); },
-    function (w) { zeige('ZAPF'); schritt(3, 'ZAPF: Das Personal hat freigegeben.'); w(1800); },
+    function (w) { zeige('PAY '); schritt(2, 'PAY: bezahlen mit Karte.'); w(2200); },
+    function (w) { zeige('ZAPF'); schritt(3, 'ZAPF: Glas unter den Hahn, los geht es.'); w(1800); },
     function (w) {
-      schritt(4, 'Der Gast zapft selbst, die Anzeige zählt mit.');
+      schritt(3, 'Der Gast zapft selbst, die Anzeige zählt mit.');
       var t0 = performance.now(), dauer = 3200;
       (function tick(t) {
         var anteil = Math.min(1, (t - t0) / dauer);
